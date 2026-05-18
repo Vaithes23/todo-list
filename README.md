@@ -29,4 +29,4 @@ A simple Todo List web application built with Laravel.
 
 ## Author
 
-Built by Vaitheswari
+Vaitheswari
