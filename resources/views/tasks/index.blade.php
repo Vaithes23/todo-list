@@ -30,7 +30,6 @@ body { background: #f4f4f4; }
 <div class="container">
 <div class="card todo-box shadow">
 <div class="card-body">
-
     <div class="d-flex align-items-center justify-content-between mb-4">
     <h3 class="mb-0">To Do List</h3>
     <div class="d-flex gap-2">
@@ -52,8 +51,10 @@ body { background: #f4f4f4; }
 
     <div class="list-group">
     @foreach($tasks as $task)
-    <div class="task-row" id="task-{{ $task->id }}">
-
+    <div class="task-row" id="">
+<!-- <div class="fw-bold me-3">
+    Task {{ $task->id }} -
+</div> -->
         {{-- View mode --}}
         {{-- View mode --}}
 <div class="view-mode" id="view-{{ $task->id }}">
